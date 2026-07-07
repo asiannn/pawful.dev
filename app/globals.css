@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+/* Root tokens shared with tame.gg — portal.css scopes the rest under .tg-site */
+:root {
+  --announcement-offset: 0px;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
